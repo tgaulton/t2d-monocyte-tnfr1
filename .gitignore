@@ -1,0 +1,9 @@
+data/
+results/*.rds
+results/*.csv
+results/*.png
+results/*.pdf
+.Rhistory
+.RData
+.DS_Store
+.Rproj.user
